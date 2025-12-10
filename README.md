@@ -125,7 +125,7 @@ joblib.dump(model, "heart_disease_model.pkl")
 
 Clone this repository:
 
-git clone https://github.com/yourusername/heart-disease-prediction.git
+git clone[ https://github.com/yourusername/heart-disease-prediction.git](https://github.com/Sainath91106/heart-attack-detection-system/tree/main)
 
 
 Install required dependencies:
